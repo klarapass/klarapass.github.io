@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Implementing the Mandatory EU 2-Step Withdrawal Button (Directive 2023/2673) with Zero JavaScript | KlaraPass EU Compliance Guides</title>
+  <meta name="description" content="Implementing the Mandatory EU 2-Step Withdrawal Button (Directive 2023/2673) with Zero JavaScript — Technical EU GPSR, Omnibus, 2026 Withdrawal & DPP guide by KlaraPass." />
+  <link rel="canonical" href="https://klarapass.com/tools/eu-withdrawal-button-generator" />
+  <style>
+    body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.65;color:#0F172A;background:#F8FAFC;margin:0;padding:24px}
+    .wrap{max-width:760px;margin:0 auto;background:#fff;border:1px solid #E2E8F0;border-radius:16px;padding:32px}
+    a{color:#047857} h1{font-size:28px;line-height:1.25;color:#0B192C;margin-top:0}
+    h2,h3{color:#0B192C;margin-top:24px} pre{background:#0F172A;color:#E2E8F0;padding:16px;border-radius:10px;overflow-x:auto}
+    code{background:#F1F5F9;padding:2px 6px;border-radius:5px;font-size:0.9em} pre code{background:transparent;padding:0}
+    .cta{margin-top:28px;padding:20px;border-radius:12px;background:#ECFDF5;border:1px solid #A7F3D0}
+    .btn{display:inline-block;background:#0B192C;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;margin-top:8px}
+    .top{font-size:13px;color:#64748B;margin-bottom:14px}
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Implementing the Mandatory EU 2-Step Withdrawal Button (Directive 2023/2673) with Zero JavaScript","datePublished":"2027-01-01","author":{"@type":"Organization","name":"KlaraPass","url":"https://klarapass.com"},"publisher":{"@type":"Organization","name":"KlaraPass","url":"https://klarapass.com"},"mainEntityOfPage":"https://klarapass.com/tools/eu-withdrawal-button-generator"}</script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top"><a href="/">&larr; KlaraPass EU Compliance Library</a> &middot; Published 2027-01-01</div>
+    <h1>Implementing the Mandatory EU 2-Step Withdrawal Button (Directive 2023/2673) with Zero JavaScript</h1>
+    <p>If you build or maintain e-commerce storefronts serving European Union consumers, <strong>Directive (EU) 2023/2673</strong> introduces a strict technical requirement: distance contracts concluded online must provide a clearly labeled, easily accessible <strong>two-step electronic withdrawal function</strong>.</p>
+<h3>What the 2-Step Flow Requires</h3>
+<ul>
+<li><strong>Step 1 — Clearly Labeled Trigger:</strong> A prominently placed button or link (e.g., <em>&quot;Withdraw from contract here&quot;</em> / <em>&quot;Vertrag hier widerrufen&quot;</em> / <em>&quot;Se rétracter du contrat ici&quot;</em>) available throughout the withdrawal period.</li>
+<li><strong>Step 2 — Explicit Confirmation &amp; Durable Receipt:</strong> After submitting order details, the shopper confirms via a distinct action (<em>&quot;Confirm withdrawal&quot;</em>) and receives an <strong>immediate timestamped durable receipt</strong> (e.g., email confirmation).</li>
+</ul>
+<h3>Zero-JS Accessible HTML Implementation</h3>
+<p>You do not need a bloated client-side widget or cookie banner to render the trigger cleanly:</p>
+<pre><code>&lt;a
+  href=&quot;https://klarapass.com/withdraw?store=YourBrand&amp;lang=en&quot;
+  rel=&quot;noopener noreferrer&quot;
+  style=&quot;display:inline-block;padding:10px 16px;border-radius:8px;background:#0B192C;color:#fff;font-weight:600;text-decoration:none&quot;
+&gt;
+  Withdraw from contract here
+&lt;/a&gt;</code></pre>
+<h3>Generate Multi-Language Snippets Instantly</h3>
+<p>We built a free, zero-cookie <strong>EU Withdrawal Button Generator</strong> supporting 6 EU languages (EN, DE, FR, ES, IT, TR) with WCAG 2.1 AA markup:</p>
+<ul>
+<li><strong>Free Generator:</strong> <a href="https://klarapass.com/tools/eu-withdrawal-button-generator" rel="noopener">https://klarapass.com/tools/eu-withdrawal-button-generator</a></li>
+<li><strong>Full EU GPSR + Omnibus + DPP Compliance Platform:</strong> <a href="https://klarapass.com" rel="noopener">https://klarapass.com</a></li>
+</ul>
+    <div class="cta">
+      <strong>Check your EU storefront compliance free in 10 seconds</strong><br/>
+      Zero-JS Shopify, WooCommerce, Wix, OpenCart &amp; Universal EU GPSR, Omnibus 30-day &amp; 2026 Withdrawal toolkit.<br/>
+      <a class="btn" href="https://klarapass.com/tools/eu-withdrawal-button-generator">Open Free Tool on KlaraPass &rarr;</a>
+    </div>
+  </div>
+</body>
+</html>
