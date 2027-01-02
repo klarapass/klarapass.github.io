@@ -1,5 +1,11 @@
 [
   {
+    "key": "devto_france_triman_infotri_svg",
+    "slug": "france-triman-infotri-svg",
+    "title": "France AGEC Triman & Info-Tri Labels for E-Commerce: Clean SVG + HTML Implementation Guide",
+    "canonical_url": "https://klarapass.com/tools/france-triman-label-generator"
+  },
+  {
     "key": "devto_eu_withdrawal_button_2026",
     "slug": "eu-withdrawal-button-2026",
     "title": "Implementing the Mandatory EU 2-Step Withdrawal Button (Directive 2023/2673) with Zero JavaScript",
